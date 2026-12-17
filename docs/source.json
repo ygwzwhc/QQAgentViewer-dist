@@ -1,0 +1,10 @@
+﻿{
+  "name": "QQ Agent 只读控制台",
+  "identifier": "com.ygwzwhc.qqagentviewer.source",
+  "subtitle": "QQ Agent 原生状态看板与安全只读控制台",
+  "tintColor": "#407EE8",
+  "apps": [],
+  "news": [],
+  "iconURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/docs/source.json"
+}
