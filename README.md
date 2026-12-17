@@ -1,4 +1,4 @@
-﻿# QQ Agent Viewer Distribution
+# QQ Agent Viewer Distribution
 
 Public SideStore / AltStore release feed for **QQ Agent 只读控制台**.
 
