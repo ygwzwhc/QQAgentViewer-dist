@@ -14,6 +14,15 @@
       "tintColor": "#407EE8",
       "versions": [
         {
+          "version": "2.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-18T06:49:46Z",
+          "downloadURL": "https://github.com/ygwzwhc/QQAgentViewer-dist/releases/download/v2.0.20/QQAgentViewer.ipa",
+          "size": 9687847,
+          "sha256": "197f3a281026d939b5ab50f51b943671e2db7ac751829da679dc0d53f4eb2978",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "2.0.19",
           "buildVersion": "19",
           "date": "2026-12-18T00:58:51Z",
