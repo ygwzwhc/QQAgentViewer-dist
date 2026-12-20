@@ -1,0 +1,29 @@
+{
+  "name": "QQ Agent 只读控制台",
+  "identifier": "com.ygwzwhc.qqagentviewer.source",
+  "subtitle": "QQ Agent 原生状态看板与安全只读控制台",
+  "tintColor": "#407EE8",
+  "apps": [
+    {
+      "name": "QQ Agent 只读控制台",
+      "bundleIdentifier": "com.ygwzwhc.qqagentviewer",
+      "developerName": "ygwzwhc",
+      "subtitle": "QQ Agent 原生状态看板与安全只读控制台",
+      "localizedDescription": "通过加密隧道查看 QQ Agent 状态、用量、虚拟世界和主机巡检。需自行导入查看凭据。",
+      "iconURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/icon.png",
+      "tintColor": "#407EE8",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "验证身份后查看 QQ Agent 只读控制台。",
+          "NSPhotoLibraryAddUsageDescription": "用于将今日穿搭、四格漫画、衣柜与日记图片保存到系统相册。",
+          "NSPhotoLibraryUsageDescription": "用于将今日穿搭、四格漫画、衣柜与日记图片保存到系统相册。"
+        }
+      }
+    }
+  ],
+  "news": [],
+  "iconURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/docs/source.json"
+}
