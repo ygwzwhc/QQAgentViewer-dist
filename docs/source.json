@@ -12,7 +12,17 @@
       "localizedDescription": "通过加密隧道查看 QQ Agent 状态、用量、虚拟世界和主机巡检。需自行导入查看凭据。",
       "iconURL": "https://raw.githubusercontent.com/ygwzwhc/QQAgentViewer-dist/main/icon.png",
       "tintColor": "#407EE8",
-      "versions": [],
+      "versions": [
+        {
+          "version": "2.0.21",
+          "buildVersion": "21",
+          "date": "2026-12-20T07:35:31Z",
+          "downloadURL": "https://github.com/ygwzwhc/QQAgentViewer-dist/releases/download/v2.0.21/QQAgentViewer.ipa",
+          "size": 9740235,
+          "sha256": "e1d14cbbae3cd2dd07cfd54ba190b3d703c54e9a4156a37732f791e2c5b310da",
+          "minOSVersion": "27.0"
+        }
+      ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
