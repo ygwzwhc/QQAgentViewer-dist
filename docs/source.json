@@ -14,6 +14,16 @@
       "tintColor": "#407EE8",
       "versions": [
         {
+          "version": "2.1.2",
+          "buildVersion": "34",
+          "date": "2026-12-31T01:34:52Z",
+          "downloadURL": "https://github.com/ygwzwhc/QQAgentViewer-dist/releases/download/v2.1.2/QQAgentViewer.ipa",
+          "size": 10755713,
+          "sha256": "6ec3e74ef1dffbc23f40d491fc6e1f38d7b781c1ca38af0a452a72995ed813c0",
+          "minOSVersion": "26.0",
+          "localizedDescription": "优化衣柜画廊：移除全部展示，细分为 15 类服装品类与 3 类造型参考，并换上统一暗夜精品概念封面图。"
+        },
+        {
           "version": "2.1.1",
           "buildVersion": "33",
           "date": "2026-12-28T03:52:46Z",
